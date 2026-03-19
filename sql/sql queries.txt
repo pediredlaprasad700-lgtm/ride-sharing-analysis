@@ -1,0 +1,17 @@
+-- Total Revenue
+SELECT SUM(Fare_Amount) AS Total_Revenue FROM rides;
+
+-- Rides per City
+SELECT City, COUNT(*) AS Total_Rides
+FROM rides
+GROUP BY City;
+
+-- Revenue by Time
+SELECT Ride_Time, SUM(Fare_Amount) AS Revenue
+FROM rides
+GROUP BY Ride_Time;
+
+-- Payment Type Count
+SELECT Payment_Type, COUNT(*) AS Count
+FROM rides
+GROUP BY Payment_Type;
